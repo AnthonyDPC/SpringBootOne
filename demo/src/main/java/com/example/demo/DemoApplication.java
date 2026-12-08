@@ -23,7 +23,7 @@ class PageController {
 
     // Home page: http://localhost:8080/
     @GetMapping("/")
-	@ResponseBody
+    @ResponseBody
     public String home() {
         return "Hello World!";
     }
